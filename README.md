@@ -1,5 +1,7 @@
 # Tic-Tac-Toe AI
 
+**Demo:** [ayse-solmaz.github.io/tic-tac-toe-ai](https://ayse-solmaz.github.io/tic-tac-toe-ai/) 
+
 A browser tic-tac-toe game where you play as **X** against an **O** opponent. The medium difficulty uses Q-learning (reinforcement learning) in the browser. Expert mode uses minimax for perfect play.
 
 No build step, no backend, no API key.
